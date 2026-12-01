@@ -106,7 +106,7 @@ var me = new Engineer(
 </a>
 
 **[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** — uptime monitoring and public status pages on **.NET 11**.
-Scheduled probes through a channel-based worker pool, incidents that open after two failed checks, live updates over SignalR, and an SSRF guard that blocks private addresses at connect time.
+Scheduled probes through a channel-based worker pool, incidents that open after two failed checks, live updates over SignalR, email alerts through a transactional outbox, and an SSRF guard that blocks private addresses at connect time.
 
 <img src="https://img.shields.io/badge/.NET%2011-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 11" />
 <img src="https://img.shields.io/badge/C%23%2015%20unions-6D4AFF?style=flat-square" alt="C# 15 unions" />
@@ -119,7 +119,7 @@ Scheduled probes through a channel-based worker pool, incidents that open after 
 
 | Project | Stack | What it does |
 |---|---|---|
-| **[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** | .NET 11 · ASP.NET Core · EF Core · SignalR | Uptime monitoring SaaS with real-time dashboard and public status pages — open source |
+| **[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** | .NET 11 · ASP.NET Core · EF Core · SignalR | Uptime monitoring SaaS with real-time dashboard, email alerts and public status pages — open source |
 | **E-Commerce & Inventory API** | ASP.NET Core · EF Core · SQL Server | Clean Architecture REST API with RBAC, order lifecycle and inventory concurrency control |
 | **Multi-Tenant CRM Platform** | Laravel · MySQL | Customer workflows, invoicing, queued PDF generation and notifications |
 | **Concurrent Data Ingestion Service** | .NET · SQL Server | Producer–consumer pipeline with Channels, batched inserts and retry policies |
