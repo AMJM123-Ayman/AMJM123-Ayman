@@ -99,7 +99,22 @@ var me = new Engineer(
 
 ---
 
-### Featured project
+### Featured projects
+
+<a href="https://github.com/AMJM123-Ayman/bookly">
+  <img src="https://raw.githubusercontent.com/AMJM123-Ayman/bookly/main/docs/calendar.png" alt="Bookly calendar" width="100%" />
+</a>
+
+**[Bookly](https://github.com/AMJM123-Ayman/bookly)**: online booking for clinics, salons and studios, built with **Blazor** on **.NET 11**.
+A public booking page per business, a live staff calendar, reminders by email with calendar invites, and no double bookings even when two customers click the same slot at the same moment.
+
+<img src="https://img.shields.io/badge/.NET%2011-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 11" />
+<img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+<img src="https://img.shields.io/badge/EF%20Core%2011-512BD4?style=flat-square" alt="EF Core 11" />
+<img src="https://img.shields.io/badge/Multi--tenant-6D4AFF?style=flat-square" alt="Multi-tenant" />
+<a href="https://github.com/AMJM123-Ayman/bookly/actions"><img src="https://github.com/AMJM123-Ayman/bookly/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+
+<br/><br/>
 
 <a href="https://github.com/AMJM123-Ayman/pulseboard">
   <img src="https://raw.githubusercontent.com/AMJM123-Ayman/pulseboard/main/docs/dashboard.png" alt="PulseBoard dashboard" width="100%" />
@@ -119,6 +134,7 @@ Scheduled probes through a channel-based worker pool, incidents that open after 
 
 | Project | Stack | What it does |
 |---|---|---|
+| **[Bookly](https://github.com/AMJM123-Ayman/bookly)** | .NET 11 · Blazor · EF Core | Booking SaaS for clinics and salons: public booking pages, live calendar, reminders, no double bookings. Open source |
 | **[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** | .NET 11 · ASP.NET Core · EF Core · SignalR | Uptime monitoring SaaS with real-time dashboard, email alerts and public status pages — open source |
 | **E-Commerce & Inventory API** | ASP.NET Core · EF Core · SQL Server | Clean Architecture REST API with RBAC, order lifecycle and inventory concurrency control |
 | **Multi-Tenant CRM Platform** | Laravel · MySQL | Customer workflows, invoicing, queued PDF generation and notifications |
