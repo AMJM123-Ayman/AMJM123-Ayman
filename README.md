@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,60:2B1E66,100:6D4AFF&height=210&section=header&text=Ayman%20Ashraf%20Jaber&fontSize=40&fontColor=EDEDEF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20.NET%20%C2%B7%20PHP%20%C2%B7%20Node.js&descSize=17&descColor=A594FF&descAlignY=58&animation=fadeIn" width="100%" alt="Ayman Ashraf Jaber — Software Engineer" />
 
-<a href="https://amjm123-ayman.github.io">
+<a href="https://aymanjaber.runasp.net">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A594FF&center=true&vCenter=true&width=620&lines=Backend+systems+in+ASP.NET+Core%2C+Laravel+and+NestJS;Clean+Architecture+%C2%B7+SOLID+%C2%B7+REST+APIs;Full-stack+from+the+database+to+the+UI" alt="Backend systems in ASP.NET Core, Laravel and NestJS" />
 </a>
 
 <br/>
 
-<a href="https://amjm123-ayman.github.io"><img src="https://img.shields.io/badge/Portfolio-amjm123--ayman.github.io-6D4AFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://aymanjaber.runasp.net"><img src="https://img.shields.io/badge/Portfolio-aymanjaber.runasp.net-6D4AFF?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ayman-ashraf-jaber-08a841382/"><img src="https://img.shields.io/badge/LinkedIn-Ayman%20Ashraf%20Jaber-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:albatiha123@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -140,7 +140,7 @@ Scheduled probes through a channel-based worker pool, incidents that open after 
 | **Multi-Tenant CRM Platform** | Laravel · MySQL | Customer workflows, invoicing, queued PDF generation and notifications |
 | **Concurrent Data Ingestion Service** | .NET · SQL Server | Producer–consumer pipeline with Channels, batched inserts and retry policies |
 
-<sub>The last three are client and private work — details on the <a href="https://amjm123-ayman.github.io/#work">portfolio</a>.</sub>
+<sub>The last three are client and private work — details on the <a href="https://aymanjaber.runasp.net/#work">portfolio</a>.</sub>
 
 ---
 
