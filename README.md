@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,60:2B1E66,100:6D4AFF&height=210&section=header&text=Ayman%20Ashraf%20Jaber&fontSize=40&fontColor=EDEDEF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20.NET%20%C2%B7%20PHP%20%C2%B7%20Node.js&descSize=17&descColor=A594FF&descAlignY=58&animation=fadeIn" width="100%" alt="Ayman Ashraf Jaber — Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,60:2B1E66,100:6D4AFF&height=210&section=header&text=Ayman%20Ashraf%20Jaber&fontSize=40&fontColor=EDEDEF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20.NET%20%C2%B7%20PHP&descSize=17&descColor=A594FF&descAlignY=58&animation=fadeIn" width="100%" alt="Ayman Ashraf Jaber — Software Engineer" />
 
 <a href="https://aymanjaber.runasp.net">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A594FF&center=true&vCenter=true&width=620&lines=Backend+systems+in+ASP.NET+Core%2C+Laravel+and+NestJS;Clean+Architecture+%C2%B7+SOLID+%C2%B7+REST+APIs;Full-stack+from+the+database+to+the+UI" alt="Backend systems in ASP.NET Core, Laravel and NestJS" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A594FF&center=true&vCenter=true&width=620&lines=Backend+systems+in+ASP.NET+Core+and+Laravel;Clean+Architecture+%C2%B7+SOLID+%C2%B7+REST+APIs;Full-stack+from+the+database+to+the+UI" alt="Backend systems in ASP.NET Core and Laravel" />
 </a>
 
 <br/>
@@ -18,20 +18,19 @@
 
 ### About me
 
-I'm a **software engineer** who builds backend systems and the products on top of them — across three ecosystems:
+I'm a **software engineer** who builds backend systems and the products on top of them, in two ecosystems:
 
 - **.NET** — ASP.NET Core APIs, Entity Framework Core, SQL Server, Clean Architecture
 - **PHP** — Laravel applications, queues, MySQL, REST APIs
-- **Node.js** — Express and NestJS services, Next.js full-stack apps, TypeScript
 
-I pick the stack that fits the problem, then hold every codebase to the same bar: clear boundaries, tested behaviour, secure defaults and code the next engineer can read.
+Most of my work is on .NET, and I take on PHP when that's what a project already runs on. Either way, every codebase gets the same bar: clear boundaries, tested behaviour, secure defaults and code the next engineer can read.
 
 ```csharp
 public sealed record Engineer(string Name, string[] Stacks, string Based);
 
 var me = new Engineer(
     Name:   "Ayman Ashraf Jaber",
-    Stacks: [".NET", "PHP", "Node.js"],
+    Stacks: [".NET", "PHP"],
     Based:  "Egypt — open to remote and international teams");
 ```
 
@@ -56,17 +55,6 @@ var me = new Engineer(
 </td>
 </tr>
 <tr>
-<td><b>Node.js</b></td>
-<td>
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</td>
-</tr>
-<tr>
 <td><b>Data</b></td>
 <td>
 <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
@@ -78,6 +66,7 @@ var me = new Engineer(
 <td>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
