@@ -1,144 +1,38 @@
-<div align="center">
+## Hi, I'm Ayman
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,60:2B1E66,100:6D4AFF&height=210&section=header&text=Ayman%20Ashraf%20Jaber&fontSize=40&fontColor=EDEDEF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20.NET%20%C2%B7%20PHP&descSize=17&descColor=A594FF&descAlignY=58&animation=fadeIn" width="100%" alt="Ayman Ashraf Jaber — Software Engineer" />
+I'm a backend developer from Egypt. Most of what I build is ASP.NET Core and C#: APIs, background jobs, and the database work behind them. I also work in PHP and Laravel, mostly on projects that already run on it.
 
-<a href="https://aymanjaber.runasp.net">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A594FF&center=true&vCenter=true&width=620&lines=Backend+systems+in+ASP.NET+Core+and+Laravel;Clean+Architecture+%C2%B7+SOLID+%C2%B7+REST+APIs;Full-stack+from+the+database+to+the+UI" alt="Backend systems in ASP.NET Core and Laravel" />
-</a>
+Before freelancing I spent two years as a software engineer at GGI. I'm finishing a degree in Computer Programming and I did the Full Stack .NET track at DEPI.
 
-<br/>
+**Portfolio:** [aymanjaber.runasp.net](https://aymanjaber.runasp.net) · **LinkedIn:** [ayman-ashraf-jaber](https://www.linkedin.com/in/ayman-ashraf-jaber-08a841382/) · **Email:** albatiha123@gmail.com
 
-<a href="https://aymanjaber.runasp.net"><img src="https://img.shields.io/badge/Portfolio-aymanjaber.runasp.net-6D4AFF?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ayman-ashraf-jaber-08a841382/"><img src="https://img.shields.io/badge/LinkedIn-Ayman%20Ashraf%20Jaber-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:albatiha123@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+### What I use
 
-</div>
+- **.NET:** C#, ASP.NET Core (Minimal APIs, Blazor), EF Core, SignalR, xUnit
+- **PHP:** Laravel, Eloquent, queues
+- **Databases:** SQL Server, PostgreSQL, MySQL, SQLite
+- **Other:** JavaScript, Git, Docker, GitHub Actions
 
----
-
-### About me
-
-I'm a **software engineer** who builds backend systems and the products on top of them, in two ecosystems:
-
-- **.NET** — ASP.NET Core APIs, Entity Framework Core, SQL Server, Clean Architecture
-- **PHP** — Laravel applications, queues, MySQL, REST APIs
-
-Most of my work is on .NET, and I take on PHP when that's what a project already runs on. Either way, every codebase gets the same bar: clear boundaries, tested behaviour, secure defaults and code the next engineer can read.
-
-```csharp
-public sealed record Engineer(string Name, string[] Stacks, string Based);
-
-var me = new Engineer(
-    Name:   "Ayman Ashraf Jaber",
-    Stacks: [".NET", "PHP"],
-    Based:  "Egypt — open to remote and international teams");
-```
-
----
-
-### Tech stack
-
-<table>
-<tr>
-<td width="140"><b>.NET</b></td>
-<td>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-<img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-</td>
-</tr>
-<tr>
-<td><b>PHP</b></td>
-<td>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-</td>
-</tr>
-<tr>
-<td><b>Foundations</b></td>
-<td>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</td>
-</tr>
-</table>
-
----
-
-### How I build
-
-| | |
-|---|---|
-| **Architecture** | Clean Architecture, SOLID, domain-first design, dependency injection |
-| **APIs** | RESTful design, OpenAPI docs, versioning, consistent error responses |
-| **Data** | Normalized schemas, indexing, migrations, query tuning |
-| **Security** | JWT / OAuth, role and permission checks, input validation, rate limiting |
-| **Quality** | Readable code, automated tests, code review, Git workflow |
-
----
-
-### Featured projects
+### Open source
 
 <a href="https://github.com/AMJM123-Ayman/bookly">
   <img src="https://raw.githubusercontent.com/AMJM123-Ayman/bookly/main/docs/calendar.png" alt="Bookly calendar" width="100%" />
 </a>
 
-**[Bookly](https://github.com/AMJM123-Ayman/bookly)**: online booking for clinics, salons and studios, built with **Blazor** on **.NET 11**.
-A public booking page per business, a live staff calendar, reminders by email with calendar invites, and no double bookings even when two customers click the same slot at the same moment.
-
-<img src="https://img.shields.io/badge/.NET%2011-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 11" />
-<img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
-<img src="https://img.shields.io/badge/EF%20Core%2011-512BD4?style=flat-square" alt="EF Core 11" />
-<img src="https://img.shields.io/badge/Multi--tenant-6D4AFF?style=flat-square" alt="Multi-tenant" />
-<a href="https://github.com/AMJM123-Ayman/bookly/actions"><img src="https://github.com/AMJM123-Ayman/bookly/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-
-<br/><br/>
+**[Bookly](https://github.com/AMJM123-Ayman/bookly)**: online booking for clinics, salons and studios, built with Blazor on .NET 11. Each business gets a public booking page and a live calendar for its staff, customers get email confirmations and reminders, and two people can't book the same slot even if they click at the same moment. [Live demo](http://bookly-ayman.runasp.net).
 
 <a href="https://github.com/AMJM123-Ayman/pulseboard">
   <img src="https://raw.githubusercontent.com/AMJM123-Ayman/pulseboard/main/docs/dashboard.png" alt="PulseBoard dashboard" width="100%" />
 </a>
 
-**[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** — uptime monitoring and public status pages on **.NET 11**.
-Scheduled probes through a channel-based worker pool, incidents that open after two failed checks, live updates over SignalR, email alerts through a transactional outbox, and an SSRF guard that blocks private addresses at connect time.
+**[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)**: uptime monitoring and public status pages on .NET 11. It checks sites on a schedule, opens an incident after two failures in a row, emails you when something goes down and comes back, and updates the dashboard live over SignalR.
 
-<img src="https://img.shields.io/badge/.NET%2011-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 11" />
-<img src="https://img.shields.io/badge/C%23%2015%20unions-6D4AFF?style=flat-square" alt="C# 15 unions" />
-<img src="https://img.shields.io/badge/EF%20Core%2011-512BD4?style=flat-square" alt="EF Core 11" />
-<img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square" alt="SignalR" />
-<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
-<a href="https://github.com/AMJM123-Ayman/pulseboard/actions"><img src="https://github.com/AMJM123-Ayman/pulseboard/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+### Client work
 
-### Selected work
+These were for clients, so the code isn't public. There's more about each on my [portfolio](https://aymanjaber.runasp.net/#work).
 
-| Project | Stack | What it does |
-|---|---|---|
-| **[Bookly](https://github.com/AMJM123-Ayman/bookly)** | .NET 11 · Blazor · EF Core | Booking SaaS for clinics and salons: public booking pages, live calendar, reminders, no double bookings. Open source |
-| **[PulseBoard](https://github.com/AMJM123-Ayman/pulseboard)** | .NET 11 · ASP.NET Core · EF Core · SignalR | Uptime monitoring SaaS with real-time dashboard, email alerts and public status pages — open source |
-| **E-Commerce & Inventory API** | ASP.NET Core · EF Core · SQL Server | Clean Architecture REST API with RBAC, order lifecycle and inventory concurrency control |
-| **Multi-Tenant CRM Platform** | Laravel · MySQL | Customer workflows, invoicing, queued PDF generation and notifications |
-| **Concurrent Data Ingestion Service** | .NET · SQL Server | Producer–consumer pipeline with Channels, batched inserts and retry policies |
+- **E-commerce and inventory API** (ASP.NET Core, EF Core, SQL Server): orders, permissions per role, and stock updates that stay correct under concurrent orders.
+- **Multi-tenant CRM and invoicing** (Laravel, MySQL): customers, workflows and invoices per company, with PDF generation and notifications on queues.
+- **Data ingestion service** (.NET, SQL Server): validates large volumes of transaction data and writes it in batches through a Channels pipeline, with retries.
 
-<sub>The last three are client and private work — details on the <a href="https://aymanjaber.runasp.net/#work">portfolio</a>.</sub>
-
----
-
-<div align="center">
-
-**Open to software engineering roles and freelance projects — remote or on-site.**
-
-<img src="https://komarev.com/ghpvc/?username=AMJM123-Ayman&style=flat-square&color=6D4AFF&label=Profile+views" alt="Profile views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D4AFF,40:2B1E66,100:0A0A0B&height=110&section=footer" width="100%" alt="" />
-
-</div>
+I'm open to freelance projects and full-time backend roles, remote or in Egypt.
