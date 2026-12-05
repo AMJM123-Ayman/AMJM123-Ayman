@@ -19,7 +19,7 @@ Before freelancing I spent two years as a software engineer at GGI. I'm finishin
   <img src="https://raw.githubusercontent.com/AMJM123-Ayman/bookly/main/docs/calendar.png" alt="Bookly calendar" width="100%" />
 </a>
 
-**[Bookly](https://github.com/AMJM123-Ayman/bookly)**: online booking for clinics, salons and studios, built with Blazor on .NET 11. Each business gets a public booking page and a live calendar for its staff, customers get email confirmations and reminders, and two people can't book the same slot even if they click at the same moment. [Live demo](http://bookly-ayman.runasp.net).
+**[Bookly](https://github.com/AMJM123-Ayman/bookly)**: online booking for clinics, salons and studios, built with Blazor on .NET 11. Each business gets a public booking page and a live calendar for its staff, customers get email confirmations and reminders, and two people can't book the same slot even if they click at the same moment. [Live demo](https://bookly-ayman.runasp.net).
 
 <a href="https://github.com/AMJM123-Ayman/pulseboard">
   <img src="https://raw.githubusercontent.com/AMJM123-Ayman/pulseboard/main/docs/dashboard.png" alt="PulseBoard dashboard" width="100%" />
